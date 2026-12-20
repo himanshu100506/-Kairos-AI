@@ -1,0 +1,35 @@
+:root {
+  --cobalt: #2438FF;
+  --ink: #0B0B14;
+  --paper: #FFFFFF;
+  --highlight: #FFE14D;
+  --signal-red: #FF4B3E;
+  --display: "Bricolage Grotesque", Impact, "Arial Black", sans-serif;
+  --sans: "DM Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  --chrome-border: 3px solid var(--ink);
+  --hard-shadow: 6px 6px 0 var(--ink);
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--cobalt);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+  color-scheme: light;
+  font-optical-sizing: auto;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--cobalt); }
+button, input, textarea, select { font: inherit; }
+button, a, input, textarea, select, summary { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible, label:has(input:focus-visible) {
+  outline: 3px solid var(--signal-red);
+  outline-offset: 3px;
+}
+::selection { color: var(--ink); background: var(--highlight); }
+#root { min-height: 100vh; }
